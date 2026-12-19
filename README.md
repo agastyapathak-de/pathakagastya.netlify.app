@@ -1,2 +1,1 @@
-# pathakagastya.netlify.app
-Netlify Library for   HTML Projects
+HTML Projects on the Netlify Site ready to use, simple Library only.
